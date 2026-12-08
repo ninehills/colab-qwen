@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Secrets & local runtime credentials
+.api_key
+.env
+
+# Large model weights & binary reference artifacts
+*.safetensors
+*.gguf
+*.basalt
+
+# Runtime logs
+*.log
